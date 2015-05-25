@@ -1,0 +1,1 @@
+Taipan is a general purpose language i'm writing. This language will be implemented in pure c.  
